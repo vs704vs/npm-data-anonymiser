@@ -1,0 +1,33 @@
+{
+  "name": "@sgbots/data-anonymiser",
+  "version": "1.0.0",
+  "description": "Detects and encrypts/decrypts Personally Identifiable Informationn in .parquet, .csv and .xlsx/.xlsm files",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vs704vs/npm-data-anonymiser.git"
+  },
+  "keywords": [
+    "detect",
+    "pii",
+    "encypt",
+    "decrypt"
+  ],
+  "author": "Vishal Sharma",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vs704vs/npm-data-anonymiser/issues"
+  },
+  "homepage": "https://github.com/vs704vs/npm-data-anonymiser#readme",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cryptr": "^6.3.0",
+    "csv-parse": "^6.1.0",
+    "form-data": "^4.0.4",
+    "parquets": "^0.10.10",
+    "xlsx": "^0.18.5"
+  }
+}

@@ -41,7 +41,7 @@ const encryptFile = async (filePath) => {
   const payload = columnData;
   try {
     const response = await axios.post(
-      "http://localhost:8000/detect-pii",
+      "https://model-fast-api-rfl0.onrender.com/detect-pii",
       payload,
       {
         headers: { "Content-Type": "application/json" },
@@ -107,7 +107,7 @@ const convertToCSV = async (filePath) => {
     const form = new FormData();
     form.append("file", fs.createReadStream(filePath));
     const response = await axios.post(
-      "http://localhost:8000/parquet-to-csv",
+      "https://model-fast-api-rfl0.onrender.com/parquet-to-csv",
       form,
       { responseType: "stream", headers: form.getHeaders() }
     );
@@ -149,7 +149,7 @@ const convertFromCSV = async (filePath, ext) => {
     const form = new FormData();
     form.append("file", fs.createReadStream(filePath));
     const response = await axios.post(
-      "http://localhost:8000/csv-to-parquet",
+      "https://model-fast-api-rfl0.onrender.com/csv-to-parquet",
       form,
       { responseType: "stream", headers: form.getHeaders() }
     );

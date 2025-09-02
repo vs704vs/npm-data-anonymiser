@@ -1,6 +1,6 @@
 {
   "name": "@sgbots/data-anonymiser",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Detects and encrypts/decrypts Personally Identifiable Informationn in .parquet, .csv and .xlsx/.xlsm files",
   "main": "index.js",
   "scripts": {

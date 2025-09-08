@@ -1,5 +1,7 @@
 # @sgbots/data-anonymiser
 
+[![npm version](https://img.shields.io/npm/v/@sgbots/data-anonymiser.svg)](https://www.npmjs.com/package/@sgbots/data-anonymiser)
+
 Detects and encrypts/decrypts Personally Identifiable Information (PII) in `.parquet`, `.csv`, `.xlsx`, and `.xlsm` files.
 
 ## Features
@@ -10,6 +12,8 @@ Detects and encrypts/decrypts Personally Identifiable Information (PII) in `.par
 - Converts between supported file formats.
 
 ## Installation
+
+See the package on [npmjs.com](https://www.npmjs.com/package/@sgbots/data-anonymiser).
 
 ```sh
 npm install @sgbots/data-anonymiser
